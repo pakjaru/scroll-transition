@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #ffffff;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+
+#canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+}
+
+section {
+  align-items: center;
+  display: flex;
+  height: 100vh;
+  font-size: 5rem;
+  justify-content: center;
+}
